@@ -1,0 +1,6 @@
+{
+  "name": "Blox Seas 2D",
+  "description": "Trò chơi nhập vai hành động thế giới mở 2D lấy cảm hứng từ Blox Fruits với 4 hòn đảo, 4 trái ác quỷ (Lửa, Băng, Sấm Sét, Rồng), Haki Vũ Trang, hệ thống nhiệm vụ, chỉ số và thuyền gỗ vượt biển.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
